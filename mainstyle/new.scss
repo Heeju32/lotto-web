@@ -1,0 +1,26 @@
+@use "../styles1/global/base";
+@use "../styles1/compositions";
+@use "../styles1/utilities";
+@use "../mainstyle/pages1/index";
+@use "../mainstyle/pages1/one";
+
+root {
+  color-scheme: light;
+}
+
+html {
+  font-size: large;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}

@@ -1,0 +1,260 @@
+$primary-red: #d91b24;
+$text-black: #000;
+$white: #fff;
+
+
+
+.lotto-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  font-family: Pretendard, sans-serif;
+
+  .left-section {
+    display: flex;
+    flex: 1.2; // 왼쪽이 조금 더 넓게 설정
+    flex-direction: column;
+
+    .top-image {
+      position: relative;
+      height: 60%; // 전체 높이의 60% 차지
+
+      .logo {
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 10px 40px;
+        font-size: 24px;
+        font-weight: bold;
+        background: $white;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; // 이미지가 비율에 맞게 꽉 차도록
+      }
+    }
+
+    .content-box {
+      flex-grow: 1;
+      padding: 60px 80px;
+      color: $text-black;
+      background: $primary-red;
+
+      h1 {
+        margin-bottom: 20px;
+        font-size: 4rem;
+        font-weight: 800;
+        letter-spacing: -1px;
+      }
+
+      p {
+        margin-bottom: 12px;
+        font-size: 1rem;
+        line-height: 1.6;
+        text-indent: 1em;
+      }
+    }
+  }
+
+  .right-section {
+    display: flex;
+    flex: 0.8;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 80px 60px 60px;
+    color: $primary-red;
+    background: #eaeaea;
+
+    .bigLotto {
+      margin-bottom: 10px;
+      font-size: 2rem;
+      font-weight: 800;
+      text-align: right;
+      letter-spacing: 0;
+    }
+
+    
+    .description {
+      p {
+        margin-bottom: 12px;
+        font-size: 1rem;
+        line-height: 1.8;
+        color: $primary-red;
+        text-indent: 1em;
+      }
+    }
+  }
+}
+
+.manipulation-section {
+  color: #d91b24;
+  background: #eaeaea;
+
+  p {
+    font-size: 16px;
+    line-height: 1.9;
+    text-indent: 1.5em;
+  }
+
+  .grid-wrapper {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px 60px; 
+    align-items: start;
+    width: min(1280px, calc(100% - 160px));
+    margin: 0 auto;
+  }
+
+  .section-title {
+    grid-row: 1;
+    grid-column: 1 / -1; 
+    padding: 100px 0 5px;
+
+    h2 {
+      margin: 0;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+  }
+
+  .text-top {
+    grid-row: 2;
+    grid-column: 1;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+  .news-images {
+    grid-row: 2;
+    grid-column: 2;
+  }
+
+  .shop-image {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .text-bottom {
+    grid-row: 3;
+    grid-column: 2;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+  @media (width <= 1024px) {
+    .grid-wrapper {
+      grid-template-columns: 1fr;
+    }
+
+    .section-title {
+      grid-row: auto;
+      grid-column: 1;
+    }
+
+    .text-top,
+    .news-images,
+    .shop-image,
+    .text-bottom {
+      grid-row: auto;
+      grid-column: 1;
+    }
+  }
+}
+
+.outline-section {
+  padding: 50px 0;
+  color: #d91b24;
+  background: #eaeaea;
+
+  .outline-wrap {
+    width: min(1280px, calc(100% - 160px));
+    padding: 40px 0 24px;
+    margin: 0 auto;
+  }
+
+  .outline-title {
+    margin: 2.2rem 0;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  .outline-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border-top: 1px solid #d91b24;
+  }
+
+  .outline-item {
+    border-bottom: 1px solid #d91b24;
+  }
+
+  
+  .outline-row {
+  display: block;         
+  width: 100%;
+  height: 100%;
+}
+
+  .dot {
+    display: block;
+    justify-self: center;
+    width: 8px;
+    height: 8px;
+    background: #d91b24;
+    border-radius: 999px;
+  }
+
+  .left,
+  .right {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+  .right {
+    justify-self: end;
+    text-align: right;
+  }
+
+ 
+  .outline-item.is-link .outline-row:hover {
+    background: #d91b24;
+    cursor: pointer;
+  }
+
+  .outline-item.is-link .outline-row:hover .left,
+  .outline-item.is-link .outline-row:hover .right {
+    color: #eaeaea;
+  }
+
+  .outline-item.is-link .outline-row:hover .dot {
+    background: #eaeaea;
+  }
+
+  .outline-footer {
+    padding: 18px 0 22px;
+    margin-top: 6rem;
+    color: #111;
+    background: #d91b24;
+  }
+
+  .footer-wrap {
+    width: min(1280px, calc(100% - 160px));
+    margin: 0 auto;
+    text-align: center;
+
+    p {
+      margin: 6px 0;
+      font-size: 12px;
+      font-weight: 400;
+    }
+  }
+  
+  @media (max-width: 1024px) {
+    .outline-wrap,
+    .footer-wrap {
+      width: calc(100% - 40px);
+    }
+

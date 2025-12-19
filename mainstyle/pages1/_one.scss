@@ -1,0 +1,145 @@
+.who-page {
+  min-height: 100vh;
+  color: #d91b24;
+  background: #eaeaea;
+}
+
+.who-wrap {
+  width: min(1280px, calc(100% - 160px));
+  padding: 60px 0 40px;
+  margin: 0 auto;
+  border: 3px solid #2a36ff;
+}
+
+.who-header {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 10px 40px 20px;
+}
+
+.who-title {
+  .kicker {
+    margin: 0;
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+}
+
+.who-tag {
+  padding-top: 14px;
+  text-align: right;
+
+  .num {
+    margin: 0;
+    font-weight: 700;
+  }
+
+  .label {
+    margin: 0;
+    font-weight: 700;
+  }
+}
+
+.who-divider {
+  height: 1px;
+  margin: 10px 40px 0;
+  background: #d91b24;
+
+  &.thin {
+    margin: 0 40px;
+  }
+}
+
+.who-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr 360px;
+  gap: 36px 40px;
+  align-items: start;
+  padding: 40px;
+}
+
+.who-subtitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.who-text {
+  p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.9;
+    text-indent: 1.5em;
+  }
+}
+
+.who-photo {
+  grid-row: 2 / span 3;
+  grid-column: 3;
+  place-self: center center;
+  margin: 0;
+
+  img {
+    display: block;
+    width: 320px;
+    height: auto;
+  }
+}
+
+/* HOME 바 */
+.who-home {
+  display: block;
+  padding: 20px 0;
+  font-size: 26px;
+  font-weight: 900;
+  color: #000;
+  text-align: center;
+  text-decoration: none;
+  background: #d91b24;
+}
+
+/* 반응형 */
+@media (width <= 1024px) {
+  .who-wrap {
+    width: calc(100% - 40px);
+    padding: 40px 0 30px;
+  }
+
+  .who-header {
+    padding: 10px 20px 20px;
+  }
+
+  .who-divider {
+    margin: 10px 20px 0;
+
+    &.thin {
+      margin: 0 20px;
+    }
+  }
+
+  .who-grid {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .who-photo {
+    grid-row: auto;
+    grid-column: auto;
+
+    img {
+      width: min(320px, 90vw);
+    }
+  }
+}
